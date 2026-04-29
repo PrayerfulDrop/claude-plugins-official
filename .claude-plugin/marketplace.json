@@ -1888,6 +1888,12 @@
       "source": "./external_plugins/telegram"
     },
     {
+      "name": "telegram-pro",
+      "description": "Drop-in alternative to the official telegram plugin: live status reactions, stall watchdog, resilient polling, and an orphan watchdog so long-running Claude sessions remain visible from your phone.",
+      "category": "productivity",
+      "source": "./external_plugins/telegram-pro"
+    },
+    {
       "name": "terraform",
       "description": "The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development.",
       "author": {

@@ -1,0 +1,12 @@
+{
+  "name": "claude-telegram-pro",
+  "description": "Telegram channel for Claude Code with live status reactions, stall watchdog, resilient polling, and an orphan watchdog. Drop-in alternative to the official telegram plugin.",
+  "version": "0.2.0",
+  "keywords": [
+    "telegram",
+    "messaging",
+    "channel",
+    "mcp",
+    "claude-code"
+  ]
+}
